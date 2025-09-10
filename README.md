@@ -1,0 +1,2 @@
+# Thzinn
+Script loção 
